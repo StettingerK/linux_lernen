@@ -36,3 +36,6 @@ jobs:
   abschluss:
     runs-on: ubuntu-latest
     needs: [melden, parallel-a]
+    steps:
+      - name: Abschluss
+      run: echo "Abschluss fertig"
